@@ -1,4 +1,4 @@
-<img src="assets/perfil-cross.png" width="100%" alt="Caio Brito e um símbolo de código, desenhados com pontos cruzados">
+![Caio Brito e um símbolo de código, desenhados com pontos cruzados](./assets/perfil-cross.png)
 
 # Olá, eu sou o Caio Brito
 
