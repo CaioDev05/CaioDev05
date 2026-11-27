@@ -6,6 +6,14 @@ Estudo **Sistemas de Informação na UNOESTE (4º termo)** e sou **estagiário d
 
 [Ver portfólio](https://portfoliocaiobrito.vercel.app/) · [Conectar no LinkedIn](https://www.linkedin.com/in/caio-henrique-ten%C3%B3rio-de-brito-86b162371/) · [Enviar e-mail](mailto:caiobrito.dev@gmail.com)
 
+<p align="center">
+  <a href="https://www.ascii-magic.com/styles/cross">
+    <img src="https://pub-76499eb758d942ca8ea20206de006180.r2.dev/style-pages/cross/hero-after.jpg" width="520" alt="Imagem de demonstração do ASCII Magic com efeito Cross">
+  </a>
+  <br>
+  <sub>Imagem de demonstração do <a href="https://www.ascii-magic.com/styles/cross">ASCII Magic</a></sub>
+</p>
+
 ## ✕ Em destaque
 
 ### [Mané DeliveryFX](https://github.com/CaioDev05/ManeDeliveryFX)
