@@ -1,3 +1,5 @@
+[![Read in English](https://img.shields.io/badge/Read_in-English-0969da?style=for-the-badge)](./README.en.md)
+
 ![Caio Brito e um símbolo de código, desenhados com pontos cruzados](./assets/perfil-cross.png)
 
 # Olá, eu sou o Caio Brito
