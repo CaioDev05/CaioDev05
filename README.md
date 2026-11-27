@@ -26,6 +26,7 @@ Estudo **Sistemas de Informação na UNOESTE (4º termo)** e sou **estagiário d
 
 ### Web
 
+- **Mente Aberta React** · Protótipo acadêmico de uma plataforma de acolhimento em saúde mental, com blog, interface de agendamento e painel de voluntários. `React` `Vite` · [Código](https://github.com/CaioDev05/MenteAberta-React)
 - **Mente Serena** · Projeto acadêmico que simula uma plataforma de acolhimento em saúde mental. Tem perfis de voluntários, conteúdo informativo e um fluxo de agendamento. `HTML` `CSS` `JavaScript` `Bootstrap` · [Código](https://github.com/CaioDev05/SaudeMentalTrabalho) · [Demonstração](https://menteabertadevweb.netlify.app/)
 - **PiadasDesenvolvimentoWeb** · Aplicação que sorteia piadas e permite filtrar por categoria. Foi um exercício de programação orientada a objetos. `HTML` `JavaScript` · [Código](https://github.com/CaioDev05/PiadasDesenvolvimentoWeb)
 - **Meu Portfólio** · Site com minha trajetória e meus projetos, adaptado de um template BootstrapMade. `HTML` `CSS` `JavaScript` `Bootstrap` · [Código](https://github.com/CaioDev05/Meu-Portfolio) · [Visitar site](https://portfoliocaiobrito.vercel.app/)
